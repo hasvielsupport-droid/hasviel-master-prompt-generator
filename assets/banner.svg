@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="Hasviel Master Prompt Generator">
+  <title>Hasviel Master Prompt Generator</title>
+  <desc>Turn any app bug into a master prompt any AI can execute.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B2F26"/>
+      <stop offset="0.55" stop-color="#0E3D30"><animate attributeName="stop-color" values="#0E3D30;#14503E;#0E3D30" dur="7s" repeatCount="indefinite"/></stop>
+      <stop offset="1" stop-color="#081F19"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#C6A15B"/><stop offset="0.5" stop-color="#E8CF9A"/><stop offset="1" stop-color="#C6A15B"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-0.4 0;0.4 0;-0.4 0" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="scan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#C6A15B" stop-opacity="0"/><stop offset="0.5" stop-color="#C6A15B" stop-opacity="0.28"/><stop offset="1" stop-color="#C6A15B" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .kicker{font-family:Inter,system-ui,sans-serif;font-size:19px;letter-spacing:4px;fill:#C6A15B;font-weight:700}
+      .title{font-family:Inter,system-ui,sans-serif;font-size:46px;fill:#F7F1E3;font-weight:800}
+      .tag{font-family:Inter,system-ui,sans-serif;font-size:24px;fill:#E7DFCC}
+      .small{font-family:Inter,system-ui,sans-serif;font-size:17px;fill:#B9CFC2}
+      .fade{opacity:0;animation:fade 1.1s ease forwards}.d1{animation-delay:.15s}.d2{animation-delay:.4s}.d3{animation-delay:.7s}
+      @keyframes fade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+      .float{animation:float 5s ease-in-out infinite alternate}.float2{animation:float 7s ease-in-out infinite alternate-reverse}
+      @keyframes float{from{transform:translateY(0)}to{transform:translateY(-16px)}}
+    </style>
+  </defs>
+  <rect width="1200" height="400" fill="url(#bg)"/>
+  <circle cx="1050" cy="40" r="190" fill="#C6A15B" opacity="0.08"/>
+  <circle cx="1120" cy="360" r="150" fill="#F7F1E3" opacity="0.05"/>
+  <g fill="#C6A15B">
+    <ellipse class="float" cx="880" cy="72" rx="13" ry="7" opacity="0.75" transform="rotate(-28 880 72)"/>
+    <ellipse class="float2" cx="820" cy="320" rx="11" ry="6" opacity="0.5" transform="rotate(-18 820 320)"/>
+    <circle class="float2" cx="1100" cy="90" r="5" opacity="0.8"/>
+    <circle class="float" cx="740" cy="60" r="4" opacity="0.7"/>
+    <circle class="float2" cx="680" cy="340" r="4" opacity="0.6"/>
+  </g>
+  <rect x="-260" y="0" width="260" height="400" fill="url(#scan)"><animate attributeName="x" values="-260;1200" dur="5.5s" repeatCount="indefinite"/></rect>
+  <g transform="translate(920,150)" class="float">
+    <rect x="0" y="0" width="220" height="140" rx="16" fill="#081F19" stroke="#C6A15B" stroke-width="4"/>
+    <circle cx="26" cy="24" r="6" fill="#C6A15B"/><circle cx="48" cy="24" r="6" fill="#F7F1E3" opacity="0.7"/><circle cx="70" cy="24" r="6" fill="#F7F1E3" opacity="0.4"/>
+    <path d="M28,62 L52,80 L28,98" fill="none" stroke="#C6A15B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="66" y="92" width="74" height="8" rx="4" fill="#F7F1E3"><animate attributeName="opacity" values="1;0.15;1" dur="1.4s" repeatCount="indefinite"/></rect>
+  </g>
+  <g class="fade d1"><text x="64" y="104" class="kicker">HASVIEL STUDIO · AGENT SKILL</text></g>
+  <g class="fade d2"><text x="62" y="172" class="title">Hasviel Master Prompt Generator</text></g>
+  <rect x="64" y="196" width="150" height="5" rx="2.5" fill="url(#gold)"/>
+  <g class="fade d3"><text x="64" y="248" class="tag">Turn any app bug into a prompt any AI can execute.</text></g>
+  <g class="fade d3"><text x="64" y="322" class="small">hasvielstudio.site  ·  Free: 2 scans lifetime  ·  11 engines  ·  19 areas</text></g>
+</svg>
