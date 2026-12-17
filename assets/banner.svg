@@ -1,50 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="Hasviel Master Prompt Generator">
-  <title>Hasviel Master Prompt Generator</title>
-  <desc>Turn any app bug into a master prompt any AI can execute.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0B2F26"/>
-      <stop offset="0.55" stop-color="#0E3D30"><animate attributeName="stop-color" values="#0E3D30;#14503E;#0E3D30" dur="7s" repeatCount="indefinite"/></stop>
-      <stop offset="1" stop-color="#081F19"/>
-    </linearGradient>
-    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#C6A15B"/><stop offset="0.5" stop-color="#E8CF9A"/><stop offset="1" stop-color="#C6A15B"/>
-      <animateTransform attributeName="gradientTransform" type="translate" values="-0.4 0;0.4 0;-0.4 0" dur="6s" repeatCount="indefinite"/>
-    </linearGradient>
-    <linearGradient id="scan" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#C6A15B" stop-opacity="0"/><stop offset="0.5" stop-color="#C6A15B" stop-opacity="0.28"/><stop offset="1" stop-color="#C6A15B" stop-opacity="0"/>
-    </linearGradient>
-    <style>
-      .kicker{font-family:Inter,system-ui,sans-serif;font-size:19px;letter-spacing:4px;fill:#C6A15B;font-weight:700}
-      .title{font-family:Inter,system-ui,sans-serif;font-size:46px;fill:#F7F1E3;font-weight:800}
-      .tag{font-family:Inter,system-ui,sans-serif;font-size:24px;fill:#E7DFCC}
-      .small{font-family:Inter,system-ui,sans-serif;font-size:17px;fill:#B9CFC2}
-      .fade{opacity:0;animation:fade 1.1s ease forwards}.d1{animation-delay:.15s}.d2{animation-delay:.4s}.d3{animation-delay:.7s}
-      @keyframes fade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
-      .float{animation:float 5s ease-in-out infinite alternate}.float2{animation:float 7s ease-in-out infinite alternate-reverse}
-      @keyframes float{from{transform:translateY(0)}to{transform:translateY(-16px)}}
-    </style>
-  </defs>
-  <rect width="1200" height="400" fill="url(#bg)"/>
-  <circle cx="1050" cy="40" r="190" fill="#C6A15B" opacity="0.08"/>
-  <circle cx="1120" cy="360" r="150" fill="#F7F1E3" opacity="0.05"/>
-  <g fill="#C6A15B">
-    <ellipse class="float" cx="880" cy="72" rx="13" ry="7" opacity="0.75" transform="rotate(-28 880 72)"/>
-    <ellipse class="float2" cx="820" cy="320" rx="11" ry="6" opacity="0.5" transform="rotate(-18 820 320)"/>
-    <circle class="float2" cx="1100" cy="90" r="5" opacity="0.8"/>
-    <circle class="float" cx="740" cy="60" r="4" opacity="0.7"/>
-    <circle class="float2" cx="680" cy="340" r="4" opacity="0.6"/>
-  </g>
-  <rect x="-260" y="0" width="260" height="400" fill="url(#scan)"><animate attributeName="x" values="-260;1200" dur="5.5s" repeatCount="indefinite"/></rect>
-  <g transform="translate(920,150)" class="float">
-    <rect x="0" y="0" width="220" height="140" rx="16" fill="#081F19" stroke="#C6A15B" stroke-width="4"/>
-    <circle cx="26" cy="24" r="6" fill="#C6A15B"/><circle cx="48" cy="24" r="6" fill="#F7F1E3" opacity="0.7"/><circle cx="70" cy="24" r="6" fill="#F7F1E3" opacity="0.4"/>
-    <path d="M28,62 L52,80 L28,98" fill="none" stroke="#C6A15B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-    <rect x="66" y="92" width="74" height="8" rx="4" fill="#F7F1E3"><animate attributeName="opacity" values="1;0.15;1" dur="1.4s" repeatCount="indefinite"/></rect>
-  </g>
-  <g class="fade d1"><text x="64" y="104" class="kicker">HASVIEL STUDIO · AGENT SKILL</text></g>
-  <g class="fade d2"><text x="62" y="172" class="title">Hasviel Master Prompt Generator</text></g>
-  <rect x="64" y="196" width="150" height="5" rx="2.5" fill="url(#gold)"/>
-  <g class="fade d3"><text x="64" y="248" class="tag">Turn any app bug into a prompt any AI can execute.</text></g>
-  <g class="fade d3"><text x="64" y="322" class="small">hasvielstudio.site  ·  Free: 2 scans lifetime  ·  11 engines  ·  19 areas</text></g>
-</svg>
+<title>Hasviel Master Prompt Generator</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B2F26"/><stop offset="0.6" stop-color="#0E3D30"/><stop offset="1" stop-color="#081F19"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C6A15B"/><stop offset="0.5" stop-color="#E8CF9A"/><stop offset="1" stop-color="#C6A15B"/></linearGradient>
+<linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C6A15B" stop-opacity="0"/><stop offset="0.5" stop-color="#C6A15B" stop-opacity="0.16"/><stop offset="1" stop-color="#C6A15B" stop-opacity="0"/></linearGradient>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#000" flood-opacity="0.35"/></filter>
+<style>
+.kicker{font-family:Inter,system-ui,-apple-system,sans-serif;font-size:17px;letter-spacing:4px;fill:#C6A15B;font-weight:700}
+.title{font-family:Inter,system-ui,-apple-system,sans-serif;font-size:47px;fill:#F7F1E3;font-weight:800}
+.tag{font-family:Inter,system-ui,-apple-system,sans-serif;font-size:20px;fill:#D8CFB8}
+.site{font-family:Inter,system-ui,sans-serif;font-size:16px;fill:#0B2F26;font-weight:700}
+.chip{font-family:Inter,system-ui,sans-serif;font-size:14px;fill:#F7F1E3;font-weight:600}
+.ct{font-family:Inter,system-ui,sans-serif;font-size:16px;fill:#17251D;font-weight:700}
+.cs{font-family:Inter,system-ui,sans-serif;font-size:13.5px;fill:#5B6B60}
+.mono{font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace;font-size:14.5px}
+.badge{font-family:Inter,system-ui,sans-serif;font-size:11.5px;font-weight:800;letter-spacing:0.6px}
+</style>
+</defs>
+<rect width="1200" height="400" fill="url(#bg)"/>
+<path d="M0 0 Q 11.0 -15.400000000000002 26.400000000000002 -17.6 Q 24.200000000000003 -2.2 8.8 4.4 Q 2.2 5.5 0 0Z" fill="#C6A15B" opacity="0.5" transform="translate(60 52) rotate(-20)"><animateTransform attributeName="transform" type="translate" values="60 52;66 62;60 52" dur="9s" repeatCount="indefinite" additive="sum"/></path><path d="M0 0 Q 13.0 -18.2 31.200000000000003 -20.8 Q 28.6 -2.6 10.4 5.2 Q 2.6 6.5 0 0Z" fill="#2E7D5B" opacity="0.55" transform="translate(520 340) rotate(140)"><animateTransform attributeName="transform" type="translate" values="520 340;526 350;520 340" dur="9s" repeatCount="indefinite" additive="sum"/></path><path d="M0 0 Q 10.0 -14.0 24.0 -16.0 Q 22.0 -2.0 8.0 4.0 Q 2.0 5.0 0 0Z" fill="#C6A15B" opacity="0.45" transform="translate(1120 60) rotate(30)"><animateTransform attributeName="transform" type="translate" values="1120 60;1126 70;1120 60" dur="9s" repeatCount="indefinite" additive="sum"/></path><path d="M0 0 Q 8.0 -11.200000000000001 19.200000000000003 -12.8 Q 17.6 -1.6 6.4 3.2 Q 1.6 4.0 0 0Z" fill="#2E7D5B" opacity="0.5" transform="translate(600 46) rotate(-60)"><animateTransform attributeName="transform" type="translate" values="600 46;606 56;600 46" dur="9s" repeatCount="indefinite" additive="sum"/></path>
+<rect x="-300" y="0" width="300" height="400" fill="url(#sweep)"><animate attributeName="x" values="-300;1200" dur="7s" repeatCount="indefinite"/></rect>
+<text x="64" y="92" class="kicker">HASVIEL STUDIO · AGENT SKILL</text>
+<text x="64" y="150" class="title">Master Prompt</text><text x="64" y="206" class="title">Generator</text><text x="64" y="268" class="tag">Bug-fix, feature and refactor prompts</text><text x="64" y="296" class="tag">your coding agent can actually use.</text>
+<rect x="64" y="322" width="196" height="38" rx="19" fill="url(#gold)"/>
+<text x="162" y="347" text-anchor="middle" class="site">hasvielstudio.site</text>
+<rect x="640" y="44" width="496" height="312" rx="16" fill="#0E241D" filter="url(#sh)"/><circle cx="676" cy="74" r="6" fill="#E0655A"/><circle cx="696" cy="74" r="6" fill="#E8B34B"/><circle cx="716" cy="74" r="6" fill="#3FA46A"/><text x="748" y="79" class="mono" fill="#9DB8A8">fix-prompt.md</text><text x="676" y="122" class="mono" fill="#C6A15B"># Fix: login loop after deploy</text><text x="676" y="152" class="mono" fill="#D8CFB8">Context: Next.js app, session cookie</text><text x="676" y="182" class="mono" fill="#D8CFB8">dropped on redirect. Evidence attached.</text><text x="676" y="212" class="mono" fill="#7FBF9A">Rules: smallest safe change first,</text><text x="676" y="242" class="mono" fill="#7FBF9A">never paste a real key — REDACTED.</text><text x="676" y="272" class="mono" fill="#D8CFB8">Verify: log in twice, refresh, log out.</text><text x="676" y="302" class="mono" fill="#C6A15B">Done when: session survives refresh.</text><rect x="676" y="326" width="10" height="18" fill="#C6A15B"><animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/></rect></svg>
